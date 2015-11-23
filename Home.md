@@ -1,1 +1,1 @@
-`Welcome to the 01.localAssembly wiki!`
+This is the manual for the local assembly pipeline.
