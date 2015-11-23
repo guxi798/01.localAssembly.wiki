@@ -4,8 +4,14 @@ This manual will describe how to apply the pipeline to genome-scale assembly wit
 Make a working directory for the whole work.Put _runMe.sh_ and _qsub.sh_ to the working directory.
 
 `mkdir localAssembly
-
 cd localAssembly`
+
+`Here's a line for us to start with.
+
+This line is separated from the one above by two newlines, so it will be a *separate paragraph*.
+
+This line is also a separate paragraph, but...
+This line is only separated by a single newline, so it's a separate line in the *same paragraph*.`
 
 Make _00.script_ and _01.data_ subdirectory under the working directory.
 
