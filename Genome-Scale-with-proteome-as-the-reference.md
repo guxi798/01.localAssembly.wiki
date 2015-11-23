@@ -1,9 +1,9 @@
 This manual will describe how to apply the pipeline to genome-scale assembly with proteome from a close relative as the reference.
 
 ### Preparation
-Make a working directory for the whole work.Put _runMe.sh_ and _qsub.sh_ to the working directory.
+Make a working directory for the whole work.Put _runMe.sh_ and _qsub.sh_ to the working directory.   
        mkdir localAssembly
-       cd localAssembly
+       cd localAssembly   
 Make _00.script_ and _01.data_ subdirectory under the working directory.
 
 `mkdir -p 01.data/00.PriorData`
