@@ -1,10 +1,12 @@
 This is the manual for the local assembly pipeline. This pipeline is used for parallelized local transcriptome assembly in de novo mode for non-model species without a reference genome. It is built upon DIAMOND, bowtie2, blast and trinity. The pipeline can be parallelized to as many jobs as the total number of paralog groups in the transcriptome, and can be very time efficient. However, usually due to the limited computational resources, it cannot achieve the maximal speed. Even so, it is still much faster and memory efficient compared to the classic trinity, with improved accuracy. 
 
 ## **Input from Users**
-** Reference **
+**Reference**
 
 Depending on your purpose, the reference can be of different data types or from different species. If you have a closely-related genome sequence, you can choose either proteome or transcriptome as the reference. Note both proteome and transcriptome are required by the program. If you only have an assembled transcriptome from trinity, it may be used for further improvement, but this mode hasn’t been validated with real data. 
-** RNA-Seq fastq data **
+
+**RNA-Seq fastq data**
+
 PE100 (or longer reads) is recommended for current parameters in the pipeline. The data should have been cleaned up by QC control. Also, it is suggested to have ribosome/small RNAs removed unless you are interested to assemble them. 
 _Note this manual currently only introduces how to start with a genome-wide proteome. Versions of starting with a transcriptome or small scale will be updated in the future._
 
